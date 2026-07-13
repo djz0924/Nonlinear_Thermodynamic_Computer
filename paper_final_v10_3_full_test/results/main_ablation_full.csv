@@ -1,0 +1,8 @@
+category,model,feature_dim,test_correct,test_total,test_accuracy
+single,K1,768,9651,10000,0.9651
+single,K2,768,9682,10000,0.9682
+single,K3,768,9603,10000,0.9603
+pair,K1K2,1536,9658,10000,0.9658
+pair,K1K3,1536,9683,10000,0.9683
+pair,K2K3,1536,9680,10000,0.9680
+dmr,K1K2K3,2304,9695,10000,0.9695

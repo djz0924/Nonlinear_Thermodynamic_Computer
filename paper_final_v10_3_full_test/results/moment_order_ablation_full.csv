@@ -1,0 +1,4 @@
+feature_channels,feature_dim,test_correct,test_total,test_accuracy
+m1,768,9377,10000,0.9377
+m1_m2,1536,9682,10000,0.9682
+m1_m2_m4,2304,9695,10000,0.9695

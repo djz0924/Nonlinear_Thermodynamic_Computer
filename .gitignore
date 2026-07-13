@@ -1,0 +1,36 @@
+# Build products
+build_cuda/
+CMakeFiles/
+CMakeCache.txt
+*.o
+*.so
+*.a
+
+# Runtime logs and temporary outputs
+repro_*
+
+# Legacy diagnostic outputs, not used in paper-final results
+*test2000*
+
+# Large generated data distributed separately as release assets
+paper_final_v10_3_full_test/features/
+paper_final_v10_3_full_test/readouts/
+paper_final_v10_3_full_test/eval/
+
+outputs_features_*/
+outputs_individual_reservoir_blocks_decorK/
+outputs_pair_reservoir_blocks_decorK/
+outputs_moment_ablation_DMR_decorK_full/
+outputs_readout_*/
+outputs_eval_*/
+outputs_logits_ensemble_*/
+outputs_error_overlap_decorK_full/
+outputs_train_k_*/
+
+# Release archive parts
+release_assets/
+
+# Large baseline artifacts; distributed separately if needed
+baselines/
+data/
+mnist/

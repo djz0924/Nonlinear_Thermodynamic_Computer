@@ -1,0 +1,4 @@
+method,feature_or_readout_space,fusion_rule,test_correct,test_total,test_accuracy
+Best SR-TRS,768,K2 only,9682,10000,0.9682
+DMR-TRS-LF equal,3x10 logits,(z1+z2+z3)/3,9684,10000,0.9684
+DMR-TRS-FL proposed,2304 features,[phi_K1,phi_K2,phi_K3],9695,10000,0.9695
