@@ -34,3 +34,9 @@ release_assets/
 baselines/
 data/
 mnist/
+
+# Large baseline/data artifacts
+baselines/
+data/
+mnist/
+run_formal_moment_ablation_DMR.sh
