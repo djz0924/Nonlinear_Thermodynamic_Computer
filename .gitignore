@@ -1,0 +1,18 @@
+# Local build, caches, secrets and LaTeX source
+.git/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.tex
+*.bib
+*.bst
+*.cls
+*.sty
+*.aux
+*.bbl
+*.blg
+*.synctex.gz
+*.o
+*.so
+*.a

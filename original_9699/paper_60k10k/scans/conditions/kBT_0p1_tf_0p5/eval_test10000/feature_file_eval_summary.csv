@@ -1,0 +1,2 @@
+count,correct,accuracy,feature_dim,output_dim,standardized
+10000,9681,0.96809999999999996,2304,10,1

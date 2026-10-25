@@ -1,0 +1,9 @@
+{
+  "source": "paper_60k10k/scans/conditions/kBT_0p1_tf_1p0",
+  "reservoir": "K2",
+  "source_weight": "artifacts/weights_60k/K2_60k.bin",
+  "feature_start": 768,
+  "feature_end_inclusive": 1535,
+  "moment_basis": "raw124",
+  "note": "Derived from the same saved joint features used by the verified 9699 model"
+}

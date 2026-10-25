@@ -1,0 +1,4 @@
+model,feature_dim,correct,wrong,accuracy
+K1,768,9575,425,0.9575
+K2,768,9637,363,0.9637
+K3,768,9577,423,0.9577

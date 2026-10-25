@@ -1,0 +1,5 @@
+Feature-file readout evaluation complete.
+Samples  = 10000
+Correct  = 9637
+Accuracy = 0.9637
+Total elapsed = 1.8365 s

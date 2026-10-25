@@ -1,0 +1,8 @@
+MNIST response-spectrum feature extraction complete.
+Images       = 100
+Features     = "results/physica_a_supplement/convergence_seed/seed_20261022_dt_0.001/features.csv"
+Manifest     = "results/physica_a_supplement/convergence_seed/seed_20261022_dt_0.001/response_spectrum_manifest.csv"
+Weights list = /home/llm/Nonlinear_Thermodynamic_Computer/thermo_single_neuron_reference_model/thermo_cpp_openmp_mpi_v9/outputs_train_k_energy_v9_N256_train60000_from_v5K_klr001_ep60/thermo_weights_energy_trainable_k.bin,/home/llm/Nonlinear_Thermodynamic_Computer/thermo_single_neuron_reference_model/thermo_cpp_openmp_mpi_general_v10_response_spectrum/thermo_cpp_openmp_mpi_general/artifacts/weights_60k/K2_60k.bin,/home/llm/Nonlinear_Thermodynamic_Computer/thermo_single_neuron_reference_model/thermo_cpp_openmp_mpi_general_v10_response_spectrum/thermo_cpp_openmp_mpi_general/artifacts/weights_60k/K3_60k.bin
+Conditions   = kBT=0.1,tf=1.0,J4=1.0
+Elapsed      = 46.0863 s
+Total elapsed = 46.1862 s

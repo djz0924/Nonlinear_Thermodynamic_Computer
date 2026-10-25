@@ -1,0 +1,24 @@
+Loading features: "/home/llm/Nonlinear_Thermodynamic_Computer/thermo_single_neuron_reference_model/thermo_cpp_openmp_mpi_general_v10_response_spectrum/thermo_cpp_openmp_mpi_general/paper_60k10k/verify_K2_matched_W6WE5S/K2_train60000.csv"
+readout epoch 1/150 loss=0.193914 acc=0.946267
+readout epoch 10/150 loss=0.129906 acc=0.965933
+readout epoch 20/150 loss=0.122406 acc=0.968983
+readout epoch 30/150 loss=0.120545 acc=0.970717
+readout epoch 40/150 loss=0.119341 acc=0.9719
+readout epoch 50/150 loss=0.119228 acc=0.971517
+readout epoch 60/150 loss=0.119165 acc=0.972533
+readout epoch 70/150 loss=0.119186 acc=0.972217
+readout epoch 80/150 loss=0.118489 acc=0.972517
+readout epoch 90/150 loss=0.118336 acc=0.973
+readout epoch 100/150 loss=0.117891 acc=0.973183
+readout epoch 110/150 loss=0.118501 acc=0.973167
+readout epoch 120/150 loss=0.117964 acc=0.973417
+readout epoch 130/150 loss=0.118068 acc=0.973083
+readout epoch 140/150 loss=0.118062 acc=0.973
+readout epoch 150/150 loss=0.118174 acc=0.973267
+Readout training complete.
+Samples       = 60000
+Feature dim   = 768
+Final loss    = 0.118174
+Train accuracy= 0.973267
+Readout file  = "/home/llm/Nonlinear_Thermodynamic_Computer/thermo_single_neuron_reference_model/thermo_cpp_openmp_mpi_general_v10_response_spectrum/thermo_cpp_openmp_mpi_general/paper_60k10k/verify_K2_matched_W6WE5S/train/readout_weights.csv"
+Total elapsed = 215.495 s

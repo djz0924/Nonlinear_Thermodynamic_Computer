@@ -1,0 +1,51 @@
+{
+  "weights": {
+    "K1": "5387215048a4bebd570d0dbc162cfc3d07a68cb8934a78123657f6775d272cc9",
+    "K2": "3139c94de6aac19aecb26ad006323e9cb1b5dbd2f3b0d81dcc57500c23bf72c4",
+    "K3": "e84ac56f00a80803022ab429eea7bfad8cb8ff09ef0111e0b25bb822067a3428"
+  },
+  "manifest_rows": [
+    {
+      "subset": "features_train60000",
+      "reservoir": "K1",
+      "source_weight": "artifacts/weights_60k/K1_60k.bin",
+      "start": 0,
+      "end": 767
+    },
+    {
+      "subset": "features_train60000",
+      "reservoir": "K2",
+      "source_weight": "artifacts/weights_60k/K2_60k.bin",
+      "start": 768,
+      "end": 1535
+    },
+    {
+      "subset": "features_train60000",
+      "reservoir": "K3",
+      "source_weight": "artifacts/weights_60k/K3_60k.bin",
+      "start": 1536,
+      "end": 2303
+    },
+    {
+      "subset": "features_test10000",
+      "reservoir": "K1",
+      "source_weight": "artifacts/weights_60k/K1_60k.bin",
+      "start": 0,
+      "end": 767
+    },
+    {
+      "subset": "features_test10000",
+      "reservoir": "K2",
+      "source_weight": "artifacts/weights_60k/K2_60k.bin",
+      "start": 768,
+      "end": 1535
+    },
+    {
+      "subset": "features_test10000",
+      "reservoir": "K3",
+      "source_weight": "artifacts/weights_60k/K3_60k.bin",
+      "start": 1536,
+      "end": 2303
+    }
+  ]
+}

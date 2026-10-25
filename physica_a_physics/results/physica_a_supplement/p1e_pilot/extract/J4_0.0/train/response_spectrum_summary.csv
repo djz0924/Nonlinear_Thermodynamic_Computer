@@ -1,0 +1,2 @@
+count,feature_dim,block_dim,num_neurons,num_reservoirs,num_conditions,M,input_dim,output_dim,J2,mu,dt,backend,data_format,data_source,input_normalize,elapsed_sec,feature_type
+2000,2304,768,256,3,1,512,784,10,1,1,0.001,cuda,idx,results/physica_a_supplement/p1e_pilot/inputs/train-images-idx3-ubyte,none,1349.266527341,response_spectrum_ex1_ex2_ex4

@@ -1,0 +1,2 @@
+count,num_neurons,input_dim,output_dim,feature_dim,epochs,batch_size,k_lr,f_lr,l2_k,l2_f,surrogate_loss,surrogate_accuracy,weights_file,surrogate_readout_file,feature_type,note
+60000,256,784,10,768,60,128,0.001,0.050000000000000003,1.0000000000000001e-05,0.001,0.29417160541823822,0.9357833333333333,artifacts/weights_60k/K2_60k.bin,paper_60k10k/reservoir_training/K2_energy/surrogate_readout.csv,ex1_ex2_ex4_surrogate,After this step, extract real SDE energy features and train a fresh standardized readout.

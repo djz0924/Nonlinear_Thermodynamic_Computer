@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "problems": [],
+  "warnings": [],
+  "metrics": {
+    "joint": {
+      "n": 10000,
+      "correct": 9699,
+      "accuracy": 0.9699
+    },
+    "K1": {
+      "n": 10000,
+      "correct": 9575,
+      "accuracy": 0.9575
+    },
+    "K2": {
+      "n": 10000,
+      "correct": 9637,
+      "accuracy": 0.9637
+    },
+    "K3": {
+      "n": 10000,
+      "correct": 9577,
+      "accuracy": 0.9577
+    },
+    "late_fusion": {
+      "n": 10000,
+      "correct": 9663,
+      "accuracy": 0.9663
+    },
+    "m1": {
+      "n": 10000,
+      "correct": 9367,
+      "accuracy": 0.9367
+    },
+    "m1_m2": {
+      "n": 10000,
+      "correct": 9701,
+      "accuracy": 0.9701
+    },
+    "joint_vs_K1": {
+      "corrected": 179,
+      "introduced": 55,
+      "common_wrong": 246,
+      "p": 1.6616224036398739e-16
+    },
+    "joint_vs_K2": {
+      "corrected": 136,
+      "introduced": 74,
+      "common_wrong": 227,
+      "p": 2.2530245105886636e-05
+    },
+    "joint_vs_K3": {
+      "corrected": 192,
+      "introduced": 70,
+      "common_wrong": 231,
+      "p": 2.5926419685717873e-14
+    },
+    "joint_vs_late": {
+      "corrected": 85,
+      "introduced": 49,
+      "common_wrong": 252,
+      "p": 0.002371823546444484
+    },
+    "m1_to_m1m2": {
+      "corrected": 388,
+      "introduced": 54,
+      "common_wrong": 245,
+      "p": 2.1549578658654223e-63
+    },
+    "m1m2_to_full": {
+      "corrected": 25,
+      "introduced": 27,
+      "common_wrong": 274,
+      "p": 0.8898839652765371
+    }
+  },
+  "hash_files_verified": 960
+}

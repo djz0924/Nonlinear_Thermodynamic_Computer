@@ -1,0 +1,7 @@
+kBT,tf,count,correct,accuracy,clip_fraction,elapsed_test_sec,directory
+0.0,1.0,10000,9739,0.9739,0.0,740.830113782,paper_60k10k/scans/conditions/kBT_0_tf_1p0
+0.025,1.0,10000,9735,0.9735,0.0,745.051732358,paper_60k10k/scans/conditions/kBT_0p025_tf_1p0
+0.05,1.0,10000,9717,0.9717,0.0,743.666594939,paper_60k10k/scans/conditions/kBT_0p05_tf_1p0
+0.1,1.0,10000,9699,0.9699,0.0,743.24105154,paper_60k10k/scans/conditions/kBT_0p1_tf_1p0
+0.2,1.0,10000,9639,0.9639,0.0,744.404144522,paper_60k10k/scans/conditions/kBT_0p2_tf_1p0
+0.4,1.0,10000,9533,0.9533,0.0,744.159534864,paper_60k10k/scans/conditions/kBT_0p4_tf_1p0

@@ -1,0 +1,4 @@
+block,reservoir,condition,weights_file,kBT,tf,J2,J4,feature_start,feature_end,moment_basis,seed_policy
+0,0,0,"artifacts/weights_60k/K1_60k.bin",0.1,0.01,1,1,0,767,raw124,independent
+1,1,0,"artifacts/weights_60k/K2_60k.bin",0.1,0.01,1,1,768,1535,raw124,independent
+2,2,0,"artifacts/weights_60k/K3_60k.bin",0.1,0.01,1,1,1536,2303,raw124,independent

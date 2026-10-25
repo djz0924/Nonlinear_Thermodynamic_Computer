@@ -1,0 +1,12 @@
+{
+  "file_count": 960,
+  "bytes": 57374688573,
+  "created_at_utc": "2026-10-23T10:59:06.192382+00:00",
+  "missing_optional_directories": [
+    "/home/llm/Physica_A/Nonlinear_Thermodynamic_Computer-main/tests"
+  ],
+  "skipped_symlinks": [],
+  "previously_uncovered_extras": [],
+  "source_paths_not_staged_from_extras": [],
+  "note": "Copied snapshot; not an independent rerun or proof of historical binary provenance"
+}

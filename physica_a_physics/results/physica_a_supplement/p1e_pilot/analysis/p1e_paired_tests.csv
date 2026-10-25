@@ -1,0 +1,12 @@
+comparison,A,B,A_wrong_B_right,A_right_B_wrong,discordant,exact_mcnemar_p
+J4=0.0: raw m4 vs Gaussian surrogate,"('0.0', 'gaussian_m4')","('0.0', 'raw_m4')",0,1,1,1.0
+J4=0.0: k4 vs Gaussian surrogate,"('0.0', 'gaussian_m4')","('0.0', 'unbiased_k4')",9,15,24,0.30745625495910645
+J4=0.0: raw m4 vs low order,"('0.0', 'low_order')","('0.0', 'raw_m4')",7,10,17,0.629058837890625
+J4=1.0: raw m4 vs Gaussian surrogate,"('1.0', 'gaussian_m4')","('1.0', 'raw_m4')",0,0,0,1.0
+J4=1.0: k4 vs Gaussian surrogate,"('1.0', 'gaussian_m4')","('1.0', 'unbiased_k4')",2,9,11,0.0654296875
+J4=1.0: raw m4 vs low order,"('1.0', 'low_order')","('1.0', 'raw_m4')",7,6,13,1.0
+J4=1 vs J4=0: low_order,"('0.0', 'low_order')","('1.0', 'low_order')",6,8,14,0.79052734375
+J4=1 vs J4=0: gaussian_m4,"('0.0', 'gaussian_m4')","('1.0', 'gaussian_m4')",8,7,15,1.0
+J4=1 vs J4=0: raw_m4,"('0.0', 'raw_m4')","('1.0', 'raw_m4')",9,7,16,0.803619384765625
+J4=1 vs J4=0: unbiased_k3,"('0.0', 'unbiased_k3')","('1.0', 'unbiased_k3')",13,6,19,0.1670684814453125
+J4=1 vs J4=0: unbiased_k4,"('0.0', 'unbiased_k4')","('1.0', 'unbiased_k4')",7,7,14,1.0

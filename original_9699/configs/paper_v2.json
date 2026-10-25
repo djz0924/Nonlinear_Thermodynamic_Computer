@@ -1,0 +1,272 @@
+{
+  "schema_version": 2,
+  "experiment_name": "paper_v2_mnist_locked",
+  "dataset": {
+    "name": "MNIST",
+    "format": "idx",
+    "train_images": "data/mnist/train-images-idx3-ubyte",
+    "train_labels": "data/mnist/train-labels-idx1-ubyte",
+    "test_images": "data/mnist/t10k-images-idx3-ubyte",
+    "test_labels": "data/mnist/t10k-labels-idx1-ubyte",
+    "train_indices": "splits/mnist_train55k.csv",
+    "validation_indices": "splits/mnist_val5k.csv",
+    "train_subset_images": "data/paper_v2/mnist/train55k-images-idx3-ubyte",
+    "train_subset_labels": "data/paper_v2/mnist/train55k-labels-idx1-ubyte",
+    "validation_subset_images": "data/paper_v2/mnist/val5k-images-idx3-ubyte",
+    "validation_subset_labels": "data/paper_v2/mnist/val5k-labels-idx1-ubyte",
+    "num_classes": 10,
+    "input_dim": 784,
+    "normalization": "pixel/255"
+  },
+  "compute": {
+    "legacy_binary": "./build_cuda/thermo_cpp",
+    "paper_v2_binary": "./build_cuda/thermo_paper_v2",
+    "backend": "cuda",
+    "mpi_ranks": 4,
+    "omp_threads": 8
+  },
+  "dynamics": {
+    "N": 256,
+    "M": 128,
+    "J2": 1.0,
+    "J4": 1.0,
+    "mu": 1.0,
+    "kBT": 0.1,
+    "dt": 0.001,
+    "tf": 1.0,
+    "x0": 0.0,
+    "boundary": "hard-clip",
+    "clip_x": 4.0,
+    "seed": 20260609,
+    "seed_policy": "independent"
+  },
+  "reservoirs": [
+    {
+      "name": "K1",
+      "role": "independent energy-polynomial surrogate reference",
+      "weights": "artifacts/weights/K1.bin",
+      "initialization": "independent_random",
+      "seed": 20260611,
+      "sW": 0.1,
+      "sK": 1.2,
+      "sB": 0.02,
+      "training": {
+        "mode": "mnist-train-k-readout-energy",
+        "epochs": 60,
+        "batch_size": 128,
+        "k_lr": 0.001,
+        "f_lr": 0.05,
+        "l2_k": 1e-05,
+        "l2_f": 0.001,
+        "train_bias": true,
+        "zero_recurrent_w": false
+      },
+      "sF": 0.1
+    },
+    {
+      "name": "K2",
+      "role": "mean-response warm start followed by energy-polynomial refinement",
+      "weights": "artifacts/weights/K2.bin",
+      "initialization": "mean_surrogate_warm_start",
+      "seed": 20260612,
+      "sW": 0.1,
+      "sK": 1.2,
+      "sB": 0.02,
+      "mean_training": {
+        "mode": "mnist-train-k-readout",
+        "epochs": 100,
+        "batch_size": 128,
+        "k_lr": 0.003,
+        "f_lr": 0.05,
+        "l2_k": 1e-05,
+        "l2_f": 0.001,
+        "train_bias": true,
+        "zero_recurrent_w": false
+      },
+      "energy_refinement": {
+        "mode": "mnist-train-k-readout-energy",
+        "epochs": 60,
+        "batch_size": 128,
+        "k_lr": 0.001,
+        "f_lr": 0.05,
+        "l2_k": 1e-05,
+        "l2_f": 0.001,
+        "train_bias": true,
+        "zero_recurrent_w": false
+      },
+      "sF": 0.1
+    },
+    {
+      "name": "K3",
+      "role": "independent stronger-directed-coupling response basis",
+      "weights": "artifacts/weights/K3.bin",
+      "initialization": "independent_random",
+      "seed": 20260613,
+      "sW": 0.2,
+      "sK": 1.2,
+      "sB": 0.02,
+      "training": {
+        "mode": "mnist-train-k-readout-energy",
+        "epochs": 80,
+        "batch_size": 128,
+        "k_lr": 0.001,
+        "f_lr": 0.05,
+        "l2_k": 1e-05,
+        "l2_f": 0.001,
+        "train_bias": true,
+        "zero_recurrent_w": false
+      },
+      "sF": 0.1
+    }
+  ],
+  "moment_bases": [
+    "raw1",
+    "raw12",
+    "raw124",
+    "central124",
+    "shape"
+  ],
+  "reservoir_sets": {
+    "K1": [
+      "K1"
+    ],
+    "K2": [
+      "K2"
+    ],
+    "K3": [
+      "K3"
+    ],
+    "K1K2": [
+      "K1",
+      "K2"
+    ],
+    "K1K3": [
+      "K1",
+      "K3"
+    ],
+    "K2K3": [
+      "K2",
+      "K3"
+    ],
+    "K1K2K3": [
+      "K1",
+      "K2",
+      "K3"
+    ]
+  },
+  "sampling_controls": {
+    "K2x3": {
+      "reservoirs": [
+        "K2",
+        "K2",
+        "K2"
+      ],
+      "M": 128,
+      "seed_policy": "independent"
+    },
+    "K2_M384": {
+      "reservoirs": [
+        "K2"
+      ],
+      "M": 384,
+      "seed_policy": "independent"
+    }
+  },
+  "readout_selection": {
+    "l2_grid": [
+      1e-05,
+      3e-05,
+      0.0001,
+      0.0003,
+      0.001,
+      0.003,
+      0.01
+    ],
+    "lr_grid": [
+      0.05
+    ],
+    "epochs_grid": [
+      150
+    ],
+    "batch_size": 128,
+    "seeds": [
+      20260621
+    ],
+    "selection_policy": "validation_selects_l2_only_lr_epochs_and_seed_predeclared"
+  },
+  "fusion": {
+    "methods": [
+      "equal_logits",
+      "validation_weighted_logits",
+      "temperature_scaled_weighted_logits",
+      "logit_stacking_30d",
+      "feature_level"
+    ]
+  },
+  "nonequilibrium_scans": {
+    "tf": [
+      0.1,
+      0.2,
+      0.5,
+      1.0,
+      2.0
+    ],
+    "kBT": [
+      0.025,
+      0.05,
+      0.1,
+      0.2,
+      0.4
+    ],
+    "common_random_across_scan_coordinates": true
+  },
+  "numerical_scans": {
+    "dt": [
+      0.002,
+      0.001,
+      0.0005
+    ],
+    "clip_x": [
+      3.0,
+      4.0,
+      6.0,
+      8.0
+    ],
+    "include_unclipped": true
+  },
+  "statistics": {
+    "trajectory_seeds": [
+      20260701,
+      20260702,
+      20260703,
+      20260704,
+      20260705
+    ],
+    "readout_seeds": [
+      20260711,
+      20260712,
+      20260713,
+      20260714,
+      20260715
+    ],
+    "bootstrap_replicates": 10000,
+    "confidence_level": 0.95
+  },
+  "locked_primary_model": {
+    "moment_basis": "raw124",
+    "reservoir_set": "K1K2K3",
+    "conditions": [
+      {
+        "kBT": 0.1,
+        "tf": 1.0,
+        "J2": 1.0,
+        "J4": 1.0
+      }
+    ]
+  },
+  "reproducibility": {
+    "require_clean_git_at_lock": true,
+    "require_committed_split_files": true,
+    "test_policy": "single_prelocked_confirmatory_suite"
+  }
+}

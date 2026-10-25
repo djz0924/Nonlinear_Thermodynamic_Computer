@@ -1,0 +1,15 @@
+kBT,tf,count,correct,accuracy,clip_fraction,elapsed_test_sec,directory
+0.0,1.0,10000,9739,0.9739,0.0,740.830113782,paper_60k10k/scans/conditions/kBT_0_tf_1p0
+0.025,1.0,10000,9735,0.9735,0.0,745.051732358,paper_60k10k/scans/conditions/kBT_0p025_tf_1p0
+0.05,1.0,10000,9717,0.9717,0.0,743.666594939,paper_60k10k/scans/conditions/kBT_0p05_tf_1p0
+0.1,0.01,10000,8927,0.8927,0.0,15.768604239,paper_60k10k/scans/conditions/kBT_0p1_tf_0p01
+0.1,0.02,10000,9004,0.9004,0.0,23.235243846,paper_60k10k/scans/conditions/kBT_0p1_tf_0p02
+0.1,0.05,10000,9352,0.9352,0.0,44.960508762,paper_60k10k/scans/conditions/kBT_0p1_tf_0p05
+0.1,0.1,10000,9502,0.9502,0.0,81.76403242,paper_60k10k/scans/conditions/kBT_0p1_tf_0p1
+0.1,0.2,10000,9606,0.9606,0.0,155.420531657,paper_60k10k/scans/conditions/kBT_0p1_tf_0p2
+0.1,0.5,10000,9681,0.9681,0.0,376.05698532,paper_60k10k/scans/conditions/kBT_0p1_tf_0p5
+0.1,1.0,10000,9699,0.9699,0.0,743.24105154,paper_60k10k/scans/conditions/kBT_0p1_tf_1p0
+0.1,2.0,10000,9718,0.9718,0.0,1477.512440644,paper_60k10k/scans/conditions/kBT_0p1_tf_2p0
+0.1,4.0,10000,9713,0.9713,0.0,2950.465070481,paper_60k10k/scans/conditions/kBT_0p1_tf_4p0
+0.2,1.0,10000,9639,0.9639,0.0,744.404144522,paper_60k10k/scans/conditions/kBT_0p2_tf_1p0
+0.4,1.0,10000,9533,0.9533,0.0,744.159534864,paper_60k10k/scans/conditions/kBT_0p4_tf_1p0
